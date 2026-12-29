@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+<rect width="500" height="400" rx="35" fill="#05080F"/>
+<rect x="12" y="12" width="476" height="376" rx="28" fill="none" stroke="#EFCB25" stroke-width="3"/>
+<path d="M12 100 L100 12 H220 L12 220Z" fill="#092A63"/>
+<path d="M488 300 L400 388 H280 L488 180Z" fill="#092A63"/>
+<text x="250" y="205" text-anchor="middle" font-family="Arial" font-size="115" font-weight="bold" fill="#E8EBF0">D<tspan fill="#1769E8">D</tspan><tspan fill="#EFCB25">S</tspan></text>
+<path d="M100 235 H400" stroke="#EFCB25" stroke-width="4"/>
+<text x="250" y="280" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#FFFFFF">DEORE DIGITAL</text>
+<text x="250" y="315" text-anchor="middle" font-family="Arial" font-size="25" fill="#B9C0CC">STUDIO</text>
+</svg>
